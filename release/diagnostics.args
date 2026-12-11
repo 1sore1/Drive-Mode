@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: MPL-2.0
+--app
+drivemode-diagnostics
+--name
+Drive Mode
+--icon
+release/icon.png
+--compat
+nbt_6.5_armv7
+--bridge
+1.12
+--bridge-uses
+show,controller
+--bridge-optional
+status,gamepad,touch,diag,car-data,service
+--bridge-cds
+driving.mode,driving.mode35up,driving.DSCActive,hmi.graphicalContext
+--bridge-diag
+12:read,18:read,19:read+codes,29:read+codes+control+drive
+--property
+Control|Manual RWD and AWD in Park
+--text
+Reads DSC and transfer-case software identifiers and stored fault codes.
+--text
+Check compatibility displays the installed DSC and VTG identifiers and verifies the software profile.
+--text
+Basic allows a manual clutch-open request and an AWD return after Park and zero speed are verified.
+--text
+Records iDrive mode and DSC status changes in the background when supported.
+--text
+Export the application log from NBT Manager on your phone.

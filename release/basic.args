@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: MPL-2.0
+--app
+drivemode-basic
+--compat
+nbt_6.5_armv7
+--bridge
+1.11
+--bridge-uses
+show,controller
+--bridge-optional
+status,live-settings,gamepad,touch,diag,companion,car-data
+--bridge-cds
+driving.mode
+--bridge-diag
+19:read,29:read
+--setting
+debug_log|Debug log|off|off,on
+--property
+Licence|MPL-2.0
+--property
+Control|Read only; no mode changes
+--text
+DriveMode basic experimental DSC and transfer-case monitor.
+--text
+Shows the reported iDrive mode separately from the transfer-case target on the tested F25.
+--text
+DSC 0F1620 control is not validated. AWD/RWD commands are disabled.
+--text
+Uses the NBTFoundry SDK. Not affiliated with BMW or xAutomotive.
